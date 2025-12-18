@@ -62,7 +62,7 @@ const Modal = ({ showModal, handleModal, addTransaction, edit, updateTransaction
         <input required value={text} onChange={(e) => setText(e.target.value)} type="text" placeholder='Enter Transaction ' className='border border-gray-400  text-white rounded-md w-full p-2.5 my-2' />
         <button className='my-4 bg-[#DBD8E3] hover:bg-[#352F44] rounded-md  text-black font-semibold w-full p-2.5  cursor-pointer  '>Save Transaction </button>
       </form>
-      <button onClick={handleModal} className='my-4 bg-red-600 hover:bg-red-700  rounded-md  text-white font-semibold w-full p-2.5  cursor-pointer  '>Close </button>
+      <button onClick={handleModal} className='my-4 bg-red-600 hover:bg-red-700  rounded-md  text-white font-semibold w-xl p-2.5  cursor-pointer  '>Close </button>
     </div>
   )
 }
